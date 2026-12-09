@@ -6,6 +6,9 @@ namespace PetrKnap\Shorts\Exception;
 
 use LogicException;
 
+/**
+ * @deprecated use {@link https://github.com/petrknap/php-exception-helpers}
+ */
 final class NotImplemented extends LogicException implements Exception
 {
     public function __construct(
