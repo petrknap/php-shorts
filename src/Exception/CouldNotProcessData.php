@@ -11,6 +11,8 @@ use Throwable;
  * This is a template, not a real {@see Exception}
  *
  * @template TData of mixed
+ *
+ * @deprecated use {@link https://github.com/petrknap/php-exception-helpers}
  */
 abstract class CouldNotProcessData extends RuntimeException
 {
